@@ -22,6 +22,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         Log.d("MainActivity","onCreate được gọi")
+        Log.d("MainActivity", "Xin chào, Chung Trịnh")
         setContent {
             StudentManagerTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
