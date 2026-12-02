@@ -39,10 +39,10 @@ fun ProfileScreen(modifier: Modifier = Modifier) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("Chung Trịnh", style = MaterialTheme.typography.titleLarge)
                     HorizontalDivider()
-                    InfoRow("Mã sinh viên", "24006789")
+                    InfoRow("Mã sinh viên", "240006789")
                     InfoRow("Lớp", "CNTT K12")
                     InfoRow("Email", "chungtrinhj@gmail.com")
-                    InfoRow("GPA", "3.45")
+                    InfoRow("GPA", "3.55")
                 }
             }
             Button(onClick = { /* xử lý ở buổi 4 */ }, modifier = Modifier.fillMaxWidth()) {
