@@ -11,6 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import vn.edu.vwa.lesson02ex.ui.studentcard.StudentCardScreen
 import vn.edu.vwa.lesson02ex.ui.theme.Lesson02ExTheme
 
 class MainActivity : ComponentActivity() {
@@ -19,12 +20,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             Lesson02ExTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Chung Trịnh",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
+                StudentCardScreen()
             }
         }
     }
