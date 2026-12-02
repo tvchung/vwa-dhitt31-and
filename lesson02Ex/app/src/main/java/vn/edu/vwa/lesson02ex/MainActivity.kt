@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
             Lesson02ExTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = "Chung Trịnh",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
